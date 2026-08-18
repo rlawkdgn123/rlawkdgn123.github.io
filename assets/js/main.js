@@ -202,6 +202,17 @@
     var card = el('a', 'project-card');
     card.href = '#/project/' + project.id;
 
+    if (project.images && project.images.length) {
+      var thumbBox = el('div', 'card-thumb');
+      var thumb = el('img');
+      thumb.src = project.images[0];
+      thumb.alt = L(project.title);
+      thumb.loading = 'lazy';
+      thumbBox.appendChild(thumb);
+      card.appendChild(thumbBox);
+      card.classList.add('has-thumb');
+    }
+
     var head = el('div', 'card-head');
     head.appendChild(statusBadge(project));
     if (project.award) head.appendChild(el('span', 'badge badge-award', L(project.award)));
@@ -318,6 +329,20 @@
 
     /* --- right: sections --- */
     var content = el('div', 'detail-content');
+
+    if (project.images && project.images.length) {
+      var gallery = el('div', 'gallery');
+      project.images.forEach(function (src, i) {
+        var fig = el('figure', 'gallery-item');
+        var img = el('img');
+        img.src = src;
+        img.alt = L(project.title) + ' — ' + (i + 1);
+        img.loading = 'lazy';
+        fig.appendChild(img);
+        gallery.appendChild(fig);
+      });
+      content.appendChild(gallery);
+    }
 
     if (project.note) {
       var note = el('div', 'callout');
