@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>김장후 · KimJangHu — Game Client Programmer</title>
+<meta name="description" content="엔진을 직접 만들며 구조를 배우는 게임 클라이언트 프로그래머 김장후의 포트폴리오.">
+<meta property="og:title" content="김장후 · KimJangHu — Game Client Programmer">
+<meta property="og:description" content="엔진을 직접 만들며 구조를 배우는 게임 클라이언트 프로그래머 김장후의 포트폴리오.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
+</head>
+<body>
+
+<a class="skip-link" href="#main" data-i18n="skipToContent">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark">KJH</span>
+      <span class="brand-text" data-i18n="brandText">포트폴리오</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#about" data-i18n="navAbout">소개</a>
+      <a href="#skills" data-i18n="navSkills">기술</a>
+      <a href="#projects" data-i18n="navProjects">프로젝트</a>
+    </nav>
+    <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch language">
+      <span class="lang-opt" data-lang="ko">KO</span>
+      <span class="lang-opt" data-lang="en">EN</span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HOME ============ -->
+  <div id="view-home">
+
+    <section class="hero">
+      <div class="wrap">
+        <p class="hero-eyebrow" data-i18n="heroEyebrow">게임 클라이언트 프로그래머</p>
+        <h1 class="hero-name" id="hero-name"></h1>
+        <p class="hero-sub" id="hero-sub"></p>
+        <p class="hero-tagline" id="hero-tagline"></p>
+        <p class="hero-intro" id="hero-intro"></p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" id="hero-email" href="#"></a>
+          <a class="btn" id="hero-github" href="#" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-ghost" id="hero-notion" href="#" target="_blank" rel="noopener" data-i18n="notionOriginal">노션 원본</a>
+        </div>
+        <dl class="hero-stats" id="hero-stats"></dl>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <h2 class="section-title" data-i18n="aboutTitle">소개</h2>
+        <div class="about-grid">
+          <div class="card">
+            <h3 class="card-title" data-i18n="education">학력</h3>
+            <ul class="timeline" id="about-education"></ul>
+          </div>
+          <div class="card">
+            <h3 class="card-title" data-i18n="awards">수상</h3>
+            <ul class="plain-list" id="about-awards"></ul>
+          </div>
+          <div class="card">
+            <h3 class="card-title" data-i18n="certifications">자격증</h3>
+            <ul class="cert-list" id="about-certs"></ul>
+          </div>
+          <div class="card">
+            <h3 class="card-title" data-i18n="military">병역</h3>
+            <p class="card-body" id="about-military"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="wrap">
+        <h2 class="section-title" data-i18n="skillsTitle">기술</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3 class="skill-label" data-i18n="skillLanguages">프로그래밍 언어</h3>
+            <ul class="chips" id="skills-languages"></ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-label" data-i18n="skillEngines">엔진</h3>
+            <ul class="chips" id="skills-engines"></ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-label" data-i18n="skillTools">툴</h3>
+            <ul class="chips" id="skills-tools"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="wrap">
+        <h2 class="section-title" data-i18n="projectsTitle">프로젝트</h2>
+        <div class="filters" id="project-filters" role="group" aria-label="Project filter"></div>
+        <div class="project-grid" id="project-grid"></div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ============ PROJECT DETAIL ============ -->
+  <div id="view-detail" hidden></div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p id="footer-name"></p>
+    <p class="footer-links">
+      <a id="footer-email" href="#"></a>
+      <a id="footer-github" href="#" target="_blank" rel="noopener">GitHub</a>
+      <a id="footer-notion" href="#" target="_blank" rel="noopener" data-i18n="notionOriginal">노션 원본</a>
+    </p>
+  </div>
+</footer>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

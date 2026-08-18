@@ -1,0 +1,770 @@
+{
+  "profile": {
+    "name": { "ko": "김장후", "en": "KimJangHu" },
+    "nameSub": { "ko": "金長厚 · KimJangHu", "en": "김장후 · 金長厚" },
+    "birth": "2002.08.26",
+    "tagline": {
+      "ko": "엔진을 직접 만들며 구조를 배우는 게임 클라이언트 프로그래머",
+      "en": "Game client programmer who builds engines from scratch to understand what's underneath"
+    },
+    "intro": {
+      "ko": "상용 엔진을 쓰는 데서 멈추지 않고, Unity의 UI·컴포넌트 시스템을 뜯어본 뒤 자체 엔진에 다시 구현해 왔습니다. WinAPI · GDI · Direct2D 위에 직접 엔진을 올려 봤고, 그 과정에서 얻은 구조적 이해를 팀 프로젝트의 설계와 협업 방식에 적용하고 있습니다.",
+      "en": "Rather than stopping at using a commercial engine, I take apart Unity's UI and component systems and rebuild them in engines of my own — on WinAPI, GDI, and Direct2D. That structural understanding is what I bring back into how I design and collaborate on team projects."
+    },
+    "email": { "user": "rlawkdgn123", "domain": "naver.com" },
+    "github": "https://github.com/rlawkdgn123",
+    "notion": "https://app.notion.com/p/179f51f0e93e80828febcdb7bf75cfa2",
+    "education": [
+      { "ko": "게임인재원 재학 중", "en": "Game Talent Academy — currently enrolled", "current": true },
+      { "ko": "한국방송통신대학교 컴퓨터과학과 3학년 재학 중", "en": "Korea National Open University, Computer Science — 3rd year, currently enrolled", "current": true },
+      { "ko": "명지전문대학 소프트웨어콘텐츠과 (2년제) 졸업", "en": "Myongji College, Software Contents (2-year) — graduated", "current": false },
+      { "ko": "인천정보산업고등학교 (IT특성화) 졸업", "en": "Incheon Information Industry High School (IT track) — graduated", "current": false }
+    ],
+    "awards": [
+      { "ko": "게임인재원 최우수상", "en": "Game Talent Academy — Grand Prize" },
+      { "ko": "게임인재원 우수상", "en": "Game Talent Academy — Excellence Award" },
+      { "ko": "전임교수상 (Operation : Rescue Strike)", "en": "Faculty Award (Operation : Rescue Strike)" }
+    ],
+    "military": {
+      "ko": "국군지휘통신사령부 M/W 운용병 (육군) · 병장 만기전역",
+      "en": "ROK Armed Forces Command & Communication — microwave systems operator, Army. Completed full service, discharged as Sergeant."
+    },
+    "certifications": [
+      { "name": { "ko": "정보처리기능사", "en": "Craftsman Information Processing" }, "grade": { "ko": "합격", "en": "Certified" } },
+      { "name": { "ko": "ITQ (한글 · PPT · 엑셀)", "en": "ITQ (Hangul, PowerPoint, Excel)" }, "grade": { "ko": "1급", "en": "Level 1" } },
+      { "name": { "ko": "GTQ (포토샵)", "en": "GTQ (Photoshop)" }, "grade": { "ko": "1급", "en": "Level 1" } }
+    ],
+    "skills": {
+      "languages": ["C", "C++", "C#", "Java"],
+      "engines": [
+        { "ko": "유니티", "en": "Unity" },
+        { "ko": "언리얼", "en": "Unreal Engine" },
+        { "ko": "자체 엔진 (Direct2D / GDI / WinAPI)", "en": "In-house engines (Direct2D / GDI / WinAPI)" }
+      ],
+      "tools": [
+        { "ko": "블렌더", "en": "Blender" },
+        { "ko": "3ds Max", "en": "3ds Max" },
+        { "ko": "포토샵", "en": "Photoshop" },
+        { "ko": "일러스트레이터", "en": "Illustrator" },
+        { "ko": "Adobe XD", "en": "Adobe XD" },
+        { "ko": "Git / SVN", "en": "Git / SVN" }
+      ]
+    }
+  },
+
+  "orgs": {
+    "gamein": { "ko": "게임인재원", "en": "Game Talent Academy" },
+    "myongji": { "ko": "명지전문대학 · 프로젝트", "en": "Myongji College · Projects" },
+    "myongji-etc": { "ko": "명지전문대학 · 기타", "en": "Myongji College · Coursework" }
+  },
+
+  "statuses": {
+    "complete": { "ko": "완성", "en": "Complete" },
+    "playable": { "ko": "플레이 가능", "en": "Playable" },
+    "wip": { "ko": "작성 중", "en": "In progress" }
+  },
+
+  "projects": [
+    {
+      "id": "who-is-vs",
+      "inHouseEngine": true,
+      "title": { "ko": "Who Is VS?", "en": "Who Is VS?" },
+      "org": "gamein",
+      "featured": true,
+      "order": 1,
+      "period": "2025.07.29 – 2025.08.14",
+      "periodNote": { "ko": "사전 엔진 제작 1주 + 2.5주 (엔진 2주, 콘텐츠 1.5주)", "en": "1 week pre-production + 2.5 weeks (2 weeks engine, 1.5 weeks content)" },
+      "engine": { "ko": "자체 엔진 (Direct2D)", "en": "In-house engine (Direct2D)" },
+      "role": { "ko": "프로그래밍", "en": "Programming" },
+      "task": { "ko": "팀원 작업 할당, 엔진 구조 설계 / 제작, 게임 메인 콘텐츠 개발", "en": "Task allocation, engine architecture design and implementation, core game content" },
+      "assets": { "ko": "없음", "en": "None" },
+      "status": "complete",
+      "teamSize": { "ko": "8인", "en": "8 people" },
+      "summary": {
+        "ko": "자체 Direct2D 엔진 위에서 UI 시스템 전반과 카드 선택 · 미니맵 시뮬레이터 플로우를 담당한 네트워크 대전 게임.",
+        "en": "A networked versus game built on an in-house Direct2D engine, where I owned the entire UI system plus the card-selection and minimap simulator flows."
+      },
+      "tags": ["C++", "Direct2D", "UI System", "Network"],
+      "links": { "github": "https://github.com/DanJi-NaRi/YunoEngine", "youtube": null, "download": null },
+      "notion": "https://app.notion.com/p/Who-Is-VS-322f51f0e93e8195b118ccd5852dff32",
+      "sections": [
+        {
+          "heading": { "ko": "담당 역할 및 성과", "en": "Role & Achievements" },
+          "items": [
+            {
+              "ko": "엔진 UI 구조 설계",
+              "en": "Designed the engine's UI architecture",
+              "children": [
+                { "ko": "UI 오브젝트 전반 설계", "en": "Designed the UI object model end to end" },
+                { "ko": "UI 흐름에 특화하여 부모 – 자식 체이닝 업데이트 시도", "en": "Implemented parent–child chained updates tuned for UI flow" },
+                { "ko": "피벗 시스템 추가", "en": "Added a pivot system" }
+              ]
+            },
+            {
+              "ko": "컴포넌트 기반 UI 오브젝트 설계",
+              "en": "Component-based UI objects",
+              "children": [
+                { "ko": "Image: 기본적인 이미지 UI", "en": "Image — the base image widget" },
+                { "ko": "Button: 이벤트 바인딩 가능 UI", "en": "Button — widget with event binding" },
+                { "ko": "Guage: 게이지 구현", "en": "Gauge — progress/stat bar" },
+                { "ko": "LetterBox: 해상도를 벗어날 시, 레터박스로 검정색 표기", "en": "LetterBox — fills out-of-aspect regions with black bars" }
+              ]
+            },
+            {
+              "ko": "카드 선택 플로우 완성",
+              "en": "Completed the card-selection flow",
+              "children": [
+                { "ko": "카드 선택 / 제출 / 미니맵 시뮬레이터 반영 플로우 전반을 제작", "en": "Built the full select → submit → minimap-simulator pipeline" },
+                { "ko": "서버에서 선택된 플레이어 기물에 맞는 카드 정보를 받아와 클라이언트에서 표기", "en": "Fetched card data for the selected piece from the server and rendered it client-side" },
+                { "ko": "선택 기물 / 필터에 맞는 필터링 기능", "en": "Filtering by selected piece and by filter criteria" },
+                { "ko": "카드 제출 / 스냅 / 리셋 기능", "en": "Card submit, snap, and reset behaviour" }
+              ]
+            },
+            {
+              "ko": "미니맵 플로우 완성",
+              "en": "Completed the minimap flow",
+              "children": [
+                { "ko": "미니맵에서 선택하여 서버에게 정보를 받아 표시하는 흐름 구현", "en": "Selection on the minimap round-trips to the server and renders the response" },
+                { "ko": "미니맵 시뮬레이터 구현. 카드를 놓을 시 방향 선택 및 예상 이동 위치가 보임", "en": "Built the minimap simulator — placing a card shows direction choices and the projected destination" }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": { "ko": "잘했던 점", "en": "What Went Well" },
+          "items": [
+            { "ko": "UI 시스템 전반과 미니맵 시뮬레이션, 제출 플로우까지 많은 내용을 필수적인 것부터 기간 내에 무사히 마친 점.", "en": "Shipped a lot — the whole UI system, minimap simulation, and submit flow — on time by working outward from the essentials." },
+            { "ko": "유니티 UI 시스템에서 필요한 기능들을 파악하여 자체 엔진 상황에 맞게 적용한 점.", "en": "Identified which parts of Unity's UI system actually mattered and adapted them to fit our own engine's constraints." }
+          ]
+        },
+        {
+          "heading": { "ko": "아쉬운 점", "en": "What Fell Short" },
+          "items": [
+            { "ko": "시간 부족으로 인한 앵커 시스템 미개발.", "en": "Ran out of time before building an anchor system." },
+            { "ko": "UI 배치 툴을 만들고 싶었으나 기간이 부족했던 점.", "en": "Wanted a visual UI layout tool, but the schedule didn't allow it." }
+          ]
+        },
+        {
+          "heading": { "ko": "개인적인 성장", "en": "Personal Growth" },
+          "items": [
+            { "ko": "엔진 구현을 하고 나니 엔진 흐름에 관한 이해도가 증가하였음.", "en": "Building the engine myself sharpened my understanding of how an engine's frame flow actually works." },
+            { "ko": "기존에는 잘 쓰지 않던 map이나 새로운 문법 등을 활용하며 경험이 쌓였음.", "en": "Got real practice with containers and language features I'd previously avoided." },
+            { "ko": "엔진 구성과 마찬가지로 효율적인 협업 방안에 대해 고민하는 계기가 됨.", "en": "Started thinking about team workflow with the same rigour I apply to engine structure." }
+          ]
+        },
+        {
+          "heading": { "ko": "개선 및 향후 계획", "en": "Next Steps" },
+          "items": [
+            { "ko": "퀘스트 게시판 방식 협업 제안", "en": "Proposed a quest-board style workflow for task distribution" },
+            { "ko": "앵커 시스템 추가", "en": "Add an anchor system" }
+          ]
+        },
+        {
+          "heading": { "ko": "기술적 성장 방향", "en": "Technical Direction" },
+          "items": [
+            { "ko": "Unity의 UI를 뜯어보며 UI 관련 지식 체득.", "en": "Reverse-engineering Unity's UI to build up first-hand UI knowledge." },
+            { "ko": "네트워크 패킷 활용 경험 체득.", "en": "Gained hands-on experience working with network packets." }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "felinia",
+      "inHouseEngine": true,
+      "title": { "ko": "펠리니아 (Felinia)", "en": "Felinia" },
+      "org": "gamein",
+      "featured": true,
+      "order": 2,
+      "period": "2025.07.29 – 2025.08.14",
+      "periodNote": { "ko": "사전 엔진 제작 1주 + 2.5주 (엔진 2주, 콘텐츠 1.5주)", "en": "1 week pre-production + 2.5 weeks (2 weeks engine, 1.5 weeks content)" },
+      "engine": { "ko": "자체 엔진 (Direct2D)", "en": "In-house engine (Direct2D)" },
+      "role": { "ko": "프로그래밍 · 팀장", "en": "Programming · Team Lead" },
+      "task": { "ko": "팀원 작업 할당, 엔진 구조 설계 / 제작, 게임 메인 콘텐츠 개발", "en": "Task allocation, engine architecture design and implementation, core game content" },
+      "assets": { "ko": "없음", "en": "None" },
+      "status": "complete",
+      "teamSize": { "ko": "8인", "en": "8 people" },
+      "summary": {
+        "ko": "Unity를 리버스 엔지니어링해 만든 자체 엔진 위의 건설 시뮬레이션. 첫 팀장 경험으로 브랜치 전략과 코드 리뷰를 운영했다.",
+        "en": "A building simulation on an in-house engine reverse-engineered from Unity — and my first time leading a team, running the branch strategy and code reviews."
+      },
+      "tags": ["C++", "Direct2D", "Engine Architecture", "Team Lead"],
+      "links": { "github": "https://github.com/rlawkdgn123/JDEngine", "youtube": null, "download": null },
+      "notion": "https://app.notion.com/p/Felinia-269f51f0e93e806aa715e7c4d93af6cd",
+      "sections": [
+        {
+          "heading": { "ko": "담당 역할 및 성과", "en": "Role & Achievements" },
+          "items": [
+            {
+              "ko": "엔진 구조 설계",
+              "en": "Engine architecture",
+              "children": [
+                { "ko": "프로젝트를 Common / Interface / Base / Core / Contents / App 계층으로 분리.", "en": "Split the project into Common / Interface / Base / Core / Contents / App layers." },
+                { "ko": "SceneManager, GameObject, Transform, Component 구조 구현.", "en": "Implemented SceneManager, GameObject, Transform, and the Component model." },
+                { "ko": "InputManager, ResourceManager, RectTransform 등 핵심 시스템 제작.", "en": "Built core systems including InputManager, ResourceManager, and RectTransform." }
+              ]
+            },
+            {
+              "ko": "메인 게임 콘텐츠 개발",
+              "en": "Core game content",
+              "children": [
+                { "ko": "GridSystem: 건물 배치 및 상호작용 로직 구현.", "en": "GridSystem — building placement and interaction logic." },
+                { "ko": "ResourceSystem: 자원 획득·소모·업그레이드 로직 구현, CSV 파싱 기반 데이터 관리.", "en": "ResourceSystem — gain/spend/upgrade logic with CSV-driven data." },
+                { "ko": "Building & Cat 콘텐츠: 설치·업그레이드·파괴 로직을 GridSystem, ResourceSystem과 연동.", "en": "Building & Cat content — place/upgrade/destroy wired into GridSystem and ResourceSystem." }
+              ]
+            },
+            {
+              "ko": "협업 및 리더십",
+              "en": "Collaboration & leadership",
+              "children": [
+                { "ko": "팀장으로서 Git/SVN 브랜치 전략 운영, PR 리뷰 및 코드 검증.", "en": "As team lead, ran the Git/SVN branch strategy, PR reviews, and code verification." },
+                { "ko": "교수 피드백 반영과 팀 내 분업 조율.", "en": "Folded in faculty feedback and coordinated the division of work." },
+                { "ko": "엔진 설계는 원활했으나, 콘텐츠 제작에서는 문서화 미흡으로 전달 오류 발생 → 협업 방식 개선 필요성을 체감.", "en": "Engine design went smoothly, but thin documentation on the content side caused handoff errors — a concrete lesson in why process matters." }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": { "ko": "잘했던 점", "en": "What Went Well" },
+          "items": [
+            { "ko": "첫 팀장 경험에도 프로젝트에 지장이 갈 만한 문제나 불화 없이 잘 진행하였음.", "en": "First time leading, and the project ran without any conflict or blocker that hurt delivery." },
+            { "ko": "기획 문제 파악 시, 아트·기획과 꾸준한 소통 및 빠른 임기응변으로 진행함으로써 소통 문제를 최소화하려고 노력한 점.", "en": "When design problems surfaced, kept talking to art and design and adapted quickly rather than letting issues sit." },
+            { "ko": "데이터 파싱으로 엑셀 시트 수정만으로 데이터 적용이 되도록 하였음.", "en": "Made game data editable straight from a spreadsheet through CSV parsing — no code change required." },
+            { "ko": "유니티에서 필요한 기능들을 리버스 엔지니어링하여 자체 엔진 상황에 맞게 적용한 점.", "en": "Reverse-engineered the Unity features we needed and adapted them to our engine's realities." }
+          ]
+        },
+        {
+          "heading": { "ko": "아쉬운 점", "en": "What Fell Short" },
+          "items": [
+            { "ko": "UI와 튜토리얼 미완성 (기간 부족).", "en": "UI and tutorial went unfinished — not enough time." },
+            { "ko": "기획적 요소 부족으로 게임 플레이의 다양성 한계.", "en": "Thin design work capped how varied the gameplay could get." },
+            { "ko": "프로젝트 단위의 DIP 원칙 적용 시도는 학습적으로 의미 있었으나, 구조 단순화가 필요했음.", "en": "Applying the Dependency Inversion Principle project-wide was a useful exercise, but the structure needed simplifying." }
+          ]
+        },
+        {
+          "heading": { "ko": "개인적인 성장", "en": "Personal Growth" },
+          "items": [
+            { "ko": "엔진 구현을 하고 나니 엔진 흐름에 관한 이해도가 증가하였음.", "en": "Building the engine myself sharpened my understanding of how an engine's frame flow actually works." },
+            { "ko": "기존에는 잘 쓰지 않던 map이나 새로운 문법 등을 활용하며 경험이 쌓였음.", "en": "Got real practice with containers and language features I'd previously avoided." },
+            { "ko": "엔진 구성과 마찬가지로 효율적인 협업 방안에 대해 고민하는 계기가 됨.", "en": "Started thinking about team workflow with the same rigour I apply to engine structure." }
+          ]
+        },
+        {
+          "heading": { "ko": "개선 및 향후 계획", "en": "Next Steps" },
+          "items": [
+            {
+              "ko": "퀘스트 게시판 방식 협업 제안",
+              "en": "Proposed a quest-board style workflow",
+              "children": [
+                { "ko": "작업을 세분화하여 리스트업하고, 팀원이 자율적으로 수주.", "en": "Break work into fine-grained tickets that teammates claim themselves." },
+                { "ko": "대기 시간 최소화, 자율성과 효율성 확보.", "en": "Minimises idle time while preserving autonomy." }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": { "ko": "기술적 성장 방향", "en": "Technical Direction" },
+          "items": [
+            { "ko": "Unity-like 엔진을 직접 구현해 구조적 이해 심화.", "en": "Deepen structural understanding by implementing a Unity-like engine end to end." },
+            { "ko": "상용 엔진 문제 분석 능력 강화.", "en": "Get better at diagnosing problems inside commercial engines." },
+            { "ko": "장기적으로 자체 엔진 개발의 기반 마련.", "en": "Lay the groundwork for serious in-house engine development." }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "gladiator",
+      "title": { "ko": "글라디아토르 (Gladiator)", "en": "Gladiator" },
+      "org": "gamein",
+      "featured": true,
+      "order": 3,
+      "period": "2026.03.04 – 2026.05.21",
+      "periodNote": { "ko": "3개월", "en": "3 months" },
+      "engine": { "ko": "유니티", "en": "Unity" },
+      "role": { "ko": "프로그래밍", "en": "Programming" },
+      "task": { "ko": "플레이어 이동/입력 구조 설계, 애니메이션 클립 정리, 테스트 씬 구성", "en": "Player movement/input architecture, animation clip organisation, test scene setup" },
+      "assets": { "ko": "그래픽", "en": "Graphics only" },
+      "status": "complete",
+      "teamSize": { "ko": "6인", "en": "6 people" },
+      "summary": {
+        "ko": "확장 가능한 플레이어 구조와 멀티 디바이스 입력 시스템을 설계하고, 반복 작업을 에디터 스크립트로 자동화한 3개월 팀 프로젝트.",
+        "en": "A three-month team project where I designed an extensible player architecture and multi-device input system, and automated the repetitive work with editor tooling."
+      },
+      "tags": ["C#", "Unity", "Input System", "Cinemachine", "Editor Tooling"],
+      "links": { "github": "https://github.com/rlawkdgn123/Gladiator", "youtube": null, "download": null },
+      "notion": "https://app.notion.com/p/Gladiator-367f51f0e93e8107a831cd3eb07601a7",
+      "sections": [
+        {
+          "heading": { "ko": "담당 역할 및 성과", "en": "Role & Achievements" },
+          "items": [
+            {
+              "ko": "플레이어 기본 구조 제작",
+              "en": "Player foundation",
+              "children": [
+                { "ko": "PlayerController를 중심으로 플레이어 관련 데이터와 상태값을 분리하여, 이후 기능을 확장하기 쉬운 구조로 제작하였음.", "en": "Separated player data from state around a central PlayerController, so later features could be added without rework." },
+                { "ko": "Animator, Rigidbody, CapsuleCollider를 자동으로 연결하는 방식을 적용하여 프리팹 세팅의 번거로움을 줄이고자 하였음.", "en": "Auto-wired Animator, Rigidbody, and CapsuleCollider to take the tedium out of prefab setup." },
+                { "ko": "이동 입력값을 방향과 세기로 나누어 관리하는 방식을 적용해, 기본 이동 기능을 제작하였음.", "en": "Modelled movement input as direction plus magnitude, and built the base locomotion on top of it." }
+              ]
+            },
+            {
+              "ko": "입력 시스템 구성",
+              "en": "Input system",
+              "children": [
+                { "ko": "Unity Input System을 활용해 이동, 시점, 공격, 상호작용, 웅크리기, 점프, 질주 등의 입력 기능을 구성하였음.", "en": "Used Unity's Input System for movement, look, attack, interact, crouch, jump, and sprint." },
+                { "ko": "Keyboard & Mouse, Gamepad 등 여러 입력 환경에 대응하는 방법을 학습 및 적용하였음.", "en": "Learned and applied how to support keyboard-and-mouse alongside gamepad." }
+              ]
+            },
+            {
+              "ko": "애니메이션 및 작업 환경 정리",
+              "en": "Animation & workflow",
+              "children": [
+                { "ko": "반복 작업을 직접 수정하는 대신 도구 및 MCP 등을 활용하여 반복 작업을 줄이는 방법을 학습 및 적용하였음.", "en": "Instead of hand-editing repetitive work, learned to reduce it with tooling and MCP-driven automation." },
+                { "ko": "시네머신을 활용하여 애니메이션에 따른 2가지 태세의 카메라 전환을 구성하였음.", "en": "Set up Cinemachine to switch between two camera stances driven by animation state." }
+              ]
+            },
+            {
+              "ko": "테스트 환경 제작",
+              "en": "Test environment",
+              "children": [
+                { "ko": "테스트 씬에서 플레이어와 적 프리팹을 배치하고, 이동 및 세팅 상태를 바로 확인할 수 있는 환경을 구성하였음.", "en": "Built a test scene where player and enemy prefabs could be dropped in and verified immediately." },
+                { "ko": "기능을 하나씩 점검하면서 구조를 정리하는 방식으로 작업을 진행하였음.", "en": "Worked feature by feature, tidying the structure as each one was verified." }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": { "ko": "잘했던 점", "en": "What Went Well" },
+          "items": [
+            { "ko": "플레이어 기능을 한 스크립트에 몰아넣기보다, 역할별로 나누어 관리하는 방식을 적용한 점.", "en": "Split player behaviour by responsibility instead of piling it into one script." },
+            { "ko": "입력 시스템을 초기에 넓게 구성하여, 이후 다른 기능을 붙이기 쉬운 기반을 마련한 점.", "en": "Laid the input system out broadly up front, which made bolting on later features cheap." },
+            { "ko": "애니메이션 정리처럼 반복되는 작업을 MCP와 접목해 에디터 스크립트를 작성하여 작업 효율을 높인 점.", "en": "Wrote editor scripts — with MCP in the loop — to automate repetitive jobs like animation cleanup." }
+          ]
+        },
+        {
+          "heading": { "ko": "아쉬운 점", "en": "What Fell Short" },
+          "items": [
+            { "ko": "이동과 입력의 기반은 잡았으나, 전투와 상태 전이 같은 핵심 게임플레이는 충분히 확장하지 못하였음.", "en": "Got the movement and input foundation right, but never extended far enough into combat and state transitions." },
+            { "ko": "일부 기능은 구조만 먼저 설계하고 실제 동작까지 완성하지 못한 부분이 있었음.", "en": "Some features were designed structurally but never finished to working behaviour." },
+            { "ko": "테스트 중심으로 작업이 진행되어, 완성된 플레이 흐름을 보여주기에는 아쉬움이 남았음.", "en": "The work stayed test-driven, so there isn't a polished play-through to show." }
+          ]
+        },
+        {
+          "heading": { "ko": "개인적인 성장", "en": "Personal Growth" },
+          "items": [
+            { "ko": "플레이어 기능을 구현하면서, 단순히 동작하게 만드는 것보다 확장 가능한 구조를 먼저 고민하는 방법을 익히게 되었음.", "en": "Learned to think about extensibility first rather than settling for something that merely works." },
+            { "ko": "입력값, 상태값, 이동값을 나누어 관리하는 방법을 학습하며 캐릭터 시스템 구성에 대한 이해도를 높일 수 있었음.", "en": "Separating input, state, and movement values deepened my grasp of how character systems are put together." },
+            { "ko": "반복 작업도 직접 손으로 처리하기보다, 도구를 만들어 해결하는 습관의 중요성을 체감하였음.", "en": "Felt first-hand why building a tool beats grinding through repetitive work by hand." },
+            { "ko": "통제 가능한 선에서의 MCP 활용으로 다양한 AI 응용법 등을 학습하였음.", "en": "Explored practical AI-assisted workflows through MCP, kept within limits I could verify." }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "operation-rescue-strike",
+      "title": { "ko": "Operation : Rescue Strike", "en": "Operation : Rescue Strike" },
+      "org": "gamein",
+      "featured": true,
+      "order": 4,
+      "award": { "ko": "전임교수상 수상", "en": "Faculty Award" },
+      "period": "2025.05.11 – 2025.05.23",
+      "periodNote": { "ko": "10일", "en": "10 days" },
+      "engine": { "ko": "유니티", "en": "Unity" },
+      "role": { "ko": "프로그래밍", "en": "Programming" },
+      "task": { "ko": "몬스터 / 보스 전반, 씬 · 오디오 매니저, 타 인원 보조", "en": "Monsters and bosses, scene and audio managers, supporting other members" },
+      "assets": { "ko": "코드 및 기능", "en": "Code and features" },
+      "status": "complete",
+      "teamSize": { "ko": "8인", "en": "8 people" },
+      "summary": {
+        "ko": "10일 만에 완성한 팀 프로젝트. 몬스터·보스 전반과 씬·오디오 매니저를 담당했고 전임교수상을 받았다.",
+        "en": "A team project finished in ten days. I owned monsters and bosses plus the scene and audio managers; it won the Faculty Award."
+      },
+      "tags": ["C#", "Unity", "Enemy AI", "Audio"],
+      "links": { "github": null, "youtube": "https://youtu.be/ir7AUB6EhA8", "download": "https://drive.google.com/drive/folders/1DguuI4CR7zwomlwvox_YkUTF9h6uGA9E?usp=drive_link" },
+      "notion": "https://app.notion.com/p/Operation-Rescue-Strike-201f51f0e93e80a0b3d0e555d1fac589",
+      "needsContent": true,
+      "sections": []
+    },
+
+    {
+      "id": "colosseum",
+      "inHouseEngine": true,
+      "title": { "ko": "콜로세움 (Colosseum)", "en": "Colosseum" },
+      "org": "gamein",
+      "featured": false,
+      "order": 5,
+      "period": null,
+      "periodNote": { "ko": "1주", "en": "1 week" },
+      "engine": { "ko": "WinAPI", "en": "WinAPI" },
+      "role": { "ko": "프로그래밍 · 기획 · 그래픽", "en": "Programming · Design · Graphics" },
+      "task": { "ko": "사운드 / 아스키 아트 변환 및 애니메이션 / 렌더 시스템 / 인풋 시스템 / 타임 시스템", "en": "Sound, ASCII-art conversion and animation, render system, input system, time system" },
+      "assets": { "ko": "그래픽", "en": "Graphics" },
+      "status": "complete",
+      "teamSize": { "ko": "2인", "en": "2 people" },
+      "summary": {
+        "ko": "3개의 직업 중 하나를 선택해 나머지 두 직업을 상대하는, 아스키 아트 기반 턴제 배틀 게임.",
+        "en": "An ASCII-art turn-based battle game: pick one of three classes and fight the other two."
+      },
+      "tags": ["C++", "WinAPI", "ASCII Art", "Turn-based"],
+      "links": { "github": null, "youtube": null, "download": null },
+      "notion": "https://app.notion.com/p/Colosseum-201f51f0e93e80f5a97ad2752558de89",
+      "needsContent": true,
+      "sections": []
+    },
+
+    {
+      "id": "caractor-fight",
+      "title": { "ko": "Caractor Fight", "en": "Caractor Fight" },
+      "org": "gamein",
+      "featured": false,
+      "order": 6,
+      "period": null,
+      "periodNote": null,
+      "engine": { "ko": "유니티", "en": "Unity" },
+      "role": { "ko": "프로그래밍 · 기획", "en": "Programming · Design" },
+      "task": { "ko": "게임 전반", "en": "The whole game" },
+      "assets": { "ko": "그래픽", "en": "Graphics" },
+      "status": "complete",
+      "teamSize": { "ko": "개인", "en": "Solo" },
+      "summary": {
+        "ko": "기획부터 구현까지 혼자 맡은 유니티 개인 프로젝트.",
+        "en": "A solo Unity project taken from design through to implementation."
+      },
+      "tags": ["C#", "Unity", "Solo"],
+      "links": { "github": "https://github.com/rlawkdgn123/CharactorFight", "youtube": null, "download": null },
+      "notion": "https://app.notion.com/p/Caractor-Fight-201f51f0e93e80c9a648e3a4a4a13762",
+      "needsContent": true,
+      "sections": []
+    },
+
+    {
+      "id": "angrybirds",
+      "inHouseEngine": true,
+      "title": { "ko": "AngryBirds 모작", "en": "AngryBirds (clone)" },
+      "org": "gamein",
+      "featured": false,
+      "order": 7,
+      "period": null,
+      "periodNote": null,
+      "engine": { "ko": "자체 엔진 (GDI)", "en": "In-house engine (GDI)" },
+      "role": { "ko": "프로그래밍 · 그래픽 · 기획", "en": "Programming · Graphics · Design" },
+      "task": { "ko": "GDI 엔진 제작 및 게임 개발", "en": "Built the GDI engine and the game on top of it" },
+      "assets": { "ko": "그래픽", "en": "Graphics" },
+      "status": "complete",
+      "teamSize": { "ko": "개인", "en": "Solo" },
+      "summary": {
+        "ko": "GDI로 엔진부터 직접 만들고 그 위에 게임까지 올린 개인 프로젝트.",
+        "en": "A solo project where I wrote the engine on GDI and then built the game on top of it."
+      },
+      "tags": ["C++", "GDI", "Physics", "Solo"],
+      "links": { "github": null, "youtube": null, "download": null },
+      "notion": "https://app.notion.com/p/AngryBirds-201f51f0e93e80cf964dd463a93963ba",
+      "needsContent": true,
+      "sections": []
+    },
+
+    {
+      "id": "grayzone",
+      "title": { "ko": "회색지대 (GrayZone)", "en": "GrayZone" },
+      "org": "gamein",
+      "featured": false,
+      "order": 8,
+      "period": "2026.06.02 –",
+      "periodNote": null,
+      "engine": null,
+      "role": null,
+      "task": null,
+      "assets": null,
+      "status": "wip",
+      "teamSize": null,
+      "summary": {
+        "ko": "진행 중인 프로젝트입니다.",
+        "en": "Currently in progress."
+      },
+      "tags": [],
+      "links": { "github": null, "youtube": null, "download": null },
+      "notion": "https://app.notion.com/p/GrayZone-393f51f0e93e802ebffde8b2e6fc0c36",
+      "needsContent": true,
+      "sections": []
+    },
+
+    {
+      "id": "gangmarok",
+      "title": { "ko": "강마록", "en": "Gangmarok" },
+      "org": "myongji",
+      "featured": true,
+      "order": 9,
+      "period": "2024",
+      "periodNote": { "ko": "45일 · 2학년 1학기 캡스톤 디자인", "en": "45 days · Year 2 Semester 1 capstone" },
+      "engine": { "ko": "유니티 (2D)", "en": "Unity (2D)" },
+      "role": { "ko": "프로그래밍 · 기획", "en": "Programming · Design" },
+      "task": { "ko": "프로젝트 전반 및 플레이어, 플레이어 스킬", "en": "Overall project support, player character, and player skills" },
+      "assets": { "ko": "없음", "en": "None" },
+      "status": "playable",
+      "teamSize": { "ko": "7인", "en": "7 people" },
+      "summary": {
+        "ko": "진행 중이던 팀에 중간 합류해 폴더·파일 체계를 다시 잡고 플레이어와 스킬 시스템을 맡았다. 스크립터블 오브젝트 기반 스킬 시스템과 더블탭 입력을 직접 구현했다.",
+        "en": "Joined a team mid-project, rebuilt its folder and file conventions, and took over the player and skill systems — including a ScriptableObject-driven skill setup and a hand-rolled double-tap input."
+      },
+      "tags": ["C#", "Unity", "ScriptableObject", "New Input System"],
+      "links": { "github": null, "youtube": "https://www.youtube.com/watch?v=ShwRH_ReuiI", "download": null },
+      "notion": "https://app.notion.com/p/2-1-2024-2D-179f51f0e93e80c7bae1cdf86204edec",
+      "sections": [
+        {
+          "heading": { "ko": "회고", "en": "Retrospective" },
+          "prose": {
+            "ko": "처음으로 중간에 팀에 난입했던 나는 유니티에 익숙하지 않아 힘들어하던 친구들을 도와주고 체계를 다시 잡기 위해 노력했던 것 같다.",
+            "en": "This was the first time I dropped into a team mid-project. I spent most of it helping teammates who were struggling with Unity and trying to put some structure back into the project."
+          },
+          "items": [
+            {
+              "ko": "폴더 구분",
+              "en": "Folder conventions",
+              "prose": {
+                "ko": "우선 뒤죽박죽 섞여있던 폴더들에 원래 하던 버릇대로 0.Scene, 1.Script 이런 형태로 중요한 순서부터 넘버링을 매겼고, 작성자 이름으로 되어있고 뒤죽박죽 섞여있던 파일들을 정리한 폴더 내에 중구분·소구분까지 해두었다. 그렇게 하니까 팀원들도 파일 찾는데 어려움을 좀 덜었던 것 같다.",
+                "en": "The folders were a mess, so I numbered them by importance the way I always do — 0.Scene, 1.Script, and so on — and re-sorted files that had been named after whoever wrote them into proper mid- and sub-categories. After that, people had a much easier time finding things."
+              }
+            },
+            {
+              "ko": "첫 스크립트 이어받기 · 애니메이션 상태 오류 방지",
+              "en": "Inheriting someone else's script, and guarding animation state",
+              "prose": {
+                "ko": "플레이어 부분을 지정받고 기존 팀원이 작업하던 스크립트를 넘겨받았는데, 당시 내 수준에서 보기에 높은 퀄리티로 보이는 유튜버가 만든 스크립트였다. 해당 영상을 다시 훑어보며 어떤 식으로 작동하는지 해석하며 조금씩 개조해나갈 수 있었다. 애니메이션 부분을 Static String으로 분리하여, Bool값을 매번 문자열로 직접 적어서 생기는 (에러 메시지도 뜨지 않는) 오류를 방지하는 것이 흥미로워 차용했다. 적용하니 확실히 접근성도 좋고 가져다 쓰기 좋았다.",
+                "en": "I was assigned the player and handed a teammate's script — one from a YouTuber that looked high-quality to me at the time. I went back through the video, worked out how it functioned, and modified it piece by piece. One idea I borrowed: pulling animation parameter names out into static strings, which prevents the silent failures you get from typing bool names as raw strings every time. It turned out to be both safer and easier to reuse."
+              }
+            },
+            {
+              "ko": "스스로 더블탭 구현해보기",
+              "en": "Writing double-tap myself",
+              "prose": {
+                "ko": "더블탭 기능 같은 부분은 뭔가 오기가 생겨서 스스로 생각해서 짜봤는데, 타이밍을 잘 맞출 수 있는 코드를 짜는 게 어렵긴 했지만 즐거웠다. 또한 인스펙터창에서 기획이 최대한 쉽고 세밀하게 조정하려면 어떤 식으로 변수를 나누어야 하나 고민했던 시간이었다.",
+                "en": "Double-tap was one I stubbornly wanted to figure out on my own. Getting the timing right was genuinely hard, and genuinely fun. It also made me think carefully about how to split variables so designers could tune it easily and precisely from the Inspector."
+              }
+            }
+          ]
+        },
+        {
+          "heading": { "ko": "구현해본 점", "en": "What I Built" },
+          "items": [
+            { "ko": "처음으로 타 인원의 스크립트를 넘겨받아 개조해보았다.", "en": "First time taking over and reworking someone else's script." },
+            { "ko": "스크립터블 오브젝트를 적극 활용하여 스킬 시스템을 구현했다.", "en": "Built the skill system around ScriptableObjects." },
+            { "ko": "UI에 일일이 할당 없이도 캐릭터 기본 설정만 해두면 아이콘 등이 바로 연결되게 하였다.", "en": "Made icons and UI hook themselves up from the character's base setup, with no manual assignment." },
+            { "ko": "더블탭 등을 스스로 생각해서 구현해보았다.", "en": "Worked out mechanics like double-tap from scratch." },
+            { "ko": "지상 / 공중 등의 상태를 나누어 애니메이션을 구분했다.", "en": "Separated grounded and airborne states to drive distinct animations." },
+            { "ko": "New Input Manager를 사용해 보았다.", "en": "Used Unity's New Input System." },
+            { "ko": "애니메이션 프레임 중간에 콜라이더 트리거를 넣어 타이밍을 맞추었다.", "en": "Placed collider triggers mid-animation-frame to land the timing." }
+          ]
+        },
+        {
+          "heading": { "ko": "아쉬운 점", "en": "What Fell Short" },
+          "items": [
+            { "ko": "처음부터 작업했으면 상을 받았을 것 같았다. 마지막 즈음에는 양산만 하면 되게끔 만들어뒀는데 시간이 아쉬웠다.", "en": "I think we'd have placed if I'd been on it from the start — by the end everything was set up so we only had to mass-produce content, and then time ran out." },
+            { "ko": "소환수나 보스도 만들고 싶었다.", "en": "I'd wanted to build summons and a boss too." }
+          ]
+        },
+        {
+          "heading": { "ko": "추가로 작업하고 싶었던 점", "en": "What I'd Add" },
+          "items": [
+            { "ko": "세 번째 스킬", "en": "A third skill" },
+            { "ko": "타 팀원의 몬스터를 보완하여 일반 스테이지 구현", "en": "Polish a teammate's monsters into a full standard stage" },
+            { "ko": "보스 제작", "en": "A boss fight" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "weird-bakery",
+      "title": { "ko": "이상한 베이커리", "en": "The Strange Bakery" },
+      "org": "myongji",
+      "featured": true,
+      "order": 10,
+      "period": "2024",
+      "periodNote": { "ko": "45일 · 2학년 2학기 캡스톤 디자인", "en": "45 days · Year 2 Semester 2 capstone" },
+      "engine": { "ko": "언리얼", "en": "Unreal Engine" },
+      "role": { "ko": "프로그래밍 · 그래픽", "en": "Programming · Graphics" },
+      "task": { "ko": "이벤트 제작 및 파티클", "en": "Event system and particles" },
+      "assets": { "ko": "없음", "en": "None" },
+      "status": "playable",
+      "teamSize": { "ko": "5인", "en": "5 people" },
+      "summary": {
+        "ko": "언리얼을 처음 다뤄본 프로젝트. 오브젝트 풀링 기반 시야 방해 이벤트와 파티클 시스템을 담당했다.",
+        "en": "My first project in Unreal. I owned the object-pooled vision-obstruction events and the particle work."
+      },
+      "tags": ["C++", "Unreal Engine", "Object Pooling", "Particles"],
+      "links": { "github": "https://github.com/sunight1999/bakery", "youtube": null, "download": null },
+      "notion": "https://app.notion.com/p/2-2-2024-3D-179f51f0e93e80bf9f41f11f0e29bb02",
+      "sections": [
+        {
+          "heading": { "ko": "회고", "en": "Retrospective" },
+          "prose": {
+            "ko": "학기를 시작하고 언리얼을 한 번 배워보고 싶다는 생각이 마구 치솟던 시기였다. 유니티도 이제 남의 도움 없이 자료조사만으로 되겠다는 자신감이 찼을 시기라 무작정 도전했다. 하지만 유니티만 해왔기 때문에 언리얼을 유니티 비유법으로 접근할 수밖에 없었는데, 클래스 상속을 비롯해 다른 생태계를 가진 부분이 많아 헷갈렸고, 정보가 유니티보다 훨씬 적은 데다 강의들조차 블루프린트 기반인 것이 많아 헤매는 일이 많았다.",
+            "en": "At the start of that semester I badly wanted to learn Unreal. I'd just reached the point where I could get through Unity on research alone, so I jumped in. But coming from Unity, I could only approach Unreal by analogy — and the ecosystems differ in real ways, starting with class inheritance. There was far less material than for Unity, and most of the tutorials were Blueprint-based, so I spent a lot of time lost."
+          },
+          "items": []
+        },
+        {
+          "heading": { "ko": "구현해본 점", "en": "What I Built" },
+          "items": [
+            { "ko": "언리얼 엔진을 다루고 처음으로 프로젝트를 제작했다.", "en": "Shipped my first project in Unreal Engine." },
+            { "ko": "엑셀 타입의 데이터베이스에서 정보를 끌어와 UI에 띄워보았다.", "en": "Pulled data from a spreadsheet-style database and surfaced it in the UI." },
+            { "ko": "오브젝트 풀링을 이용한 시야 방해 이벤트를 구현해보았다.", "en": "Implemented object-pooled vision-obstruction events." },
+            { "ko": "기초적인 UI를 구현해보았다.", "en": "Built the basic UI." },
+            { "ko": "파티클 시스템을 이용해 스프링클러를 구현해봤다.", "en": "Built a sprinkler effect with the particle system." }
+          ]
+        },
+        {
+          "heading": { "ko": "아쉬운 점", "en": "What Fell Short" },
+          "items": [
+            { "ko": "언리얼을 학기 시작과 동시에 공부하기 시작해서 시간이 너무 촉박했다. 언리얼은 따로 공부하고 유니티 프로젝트를 맡는 게 더 나았을 것 같지만, 이 또한 소중한 경험이 되었다.", "en": "Starting Unreal the same week the semester began left almost no runway. Studying Unreal separately and taking a Unity project would probably have been the smarter call — though I don't regret the experience." }
+          ]
+        },
+        {
+          "heading": { "ko": "추가로 작업하고 싶었던 점", "en": "What I'd Add" },
+          "items": [
+            { "ko": "더 많은 이상현상(이벤트) 시스템", "en": "A wider range of anomaly events" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "cheongryong-skyisland",
+      "title": { "ko": "청룡 하늘섬", "en": "Azure Dragon Sky Island" },
+      "org": "myongji-etc",
+      "featured": false,
+      "order": 11,
+      "period": "2024.03.04 – 2024.04.27",
+      "periodNote": { "ko": "2개월 가량 · 3D그래픽 디자인 중간 과제", "en": "About 2 months · 3D Graphic Design, midterm" },
+      "engine": { "ko": "블렌더", "en": "Blender" },
+      "role": { "ko": "그래픽", "en": "Graphics" },
+      "task": { "ko": "하늘섬 제작", "en": "Modelled the sky island" },
+      "assets": { "ko": "없음", "en": "None" },
+      "status": "complete",
+      "teamSize": { "ko": "개인", "en": "Solo" },
+      "summary": {
+        "ko": "블렌더를 처음 배우며 컨셉부터 직접 정해 만든 로우폴리 하늘섬. 드래곤은 브러시로 직접 조각했다.",
+        "en": "A low-poly sky island built while learning Blender from scratch, concept and all — the dragon was sculpted by hand with brushes."
+      },
+      "tags": ["Blender", "Low Poly", "Sculpting", "Solo"],
+      "links": { "github": null, "youtube": null, "download": null },
+      "notion": "https://app.notion.com/p/2-1-2024-3D-3D-179f51f0e93e8028babce152f1a3d8e3",
+      "sections": [
+        {
+          "heading": { "ko": "회고", "en": "Retrospective" },
+          "prose": {
+            "ko": "해당 수업이 학교에서 블렌더를 처음 배우는 과정이었다. 중간 목표는 본인이 컨셉을 정하는 로우폴리 하늘 섬 만들기. 생각보다 3ds Max와 기능이 달라 헷갈리는 부분이 많아 처음에는 애먹었지만 금방 만들게 되었다. 그래픽 수업 특징인데, 개인적으로 디테일에 신경을 쓰느라 템포를 놓칠 때가 많아 진행이 빠른 부분을 따라가기 벅찼다. 그래도 진도를 따라가기만 하면 처음 하는 수준에서는 퀄리티가 나쁘지 않았던 것 같다. 중간고사에서는 기본 기능 위주로만 알기 때문에 순수히 시간을 갈아서 만든 느낌이었다. (특히 드래곤 부분은 브러시로 직접 깎느라 바빴다.)",
+            "en": "This class was my introduction to Blender. The midterm brief was a low-poly sky island with a concept of your own choosing. Blender turned out to work quite differently from 3ds Max, so I struggled at first, but it came together fast. As usual in graphics classes, I lose tempo fussing over detail, which made keeping up with the pace hard. Still, as long as I kept up with the syllabus the quality held up for a first attempt. Since we only knew the basics at midterm, it really came down to hours spent — especially the dragon, which I carved out by hand with brushes."
+          },
+          "items": []
+        },
+        {
+          "heading": { "ko": "구현해본 점", "en": "What I Built" },
+          "items": [
+            { "ko": "블렌더의 기초 기능을 잘 조합해봤다.", "en": "Combined Blender's fundamentals into a finished piece." },
+            { "ko": "브러시 기능을 적극 사용해봤다.", "en": "Leaned hard on the sculpting brushes." }
+          ]
+        },
+        {
+          "heading": { "ko": "아쉬운 점", "en": "What Fell Short" },
+          "items": [
+            { "ko": "부족한 시간", "en": "Not enough time" },
+            { "ko": "번개 디테일 — 시간상 기존 과제로 제출했던 가시나무를 임기응변으로 사용했다.", "en": "The lightning detail — I improvised by reusing a thorn tree from an earlier assignment." },
+            { "ko": "광원 배치 — 분위기가 너무 어두컴컴했나 싶다.", "en": "Lighting placement — in hindsight the mood came out too dim." }
+          ]
+        },
+        {
+          "heading": { "ko": "추가로 작업하고 싶었던 점", "en": "What I'd Add" },
+          "items": [
+            { "ko": "건물마다 디테일을 더 추가", "en": "More detail on each building" },
+            { "ko": "강이 신비로운 느낌이 더 들도록 변경", "en": "Make the river feel more otherworldly" },
+            { "ko": "섬 아래 선착장에 있는 배의 디테일 향상", "en": "Improve the boat at the dock beneath the island" },
+            { "ko": "사람 추가", "en": "Add figures" },
+            { "ko": "번개 광원 추가", "en": "Add lightning as a light source" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "cozy-room",
+      "title": { "ko": "COZY ROOM", "en": "COZY ROOM" },
+      "org": "myongji-etc",
+      "featured": false,
+      "order": 12,
+      "period": "2024",
+      "periodNote": { "ko": "3D그래픽 디자인 기말 과제", "en": "3D Graphic Design, final" },
+      "engine": { "ko": "블렌더", "en": "Blender" },
+      "role": { "ko": "그래픽", "en": "Graphics" },
+      "task": { "ko": "나만의 방 만들기", "en": "Build a room of my own" },
+      "assets": { "ko": "그래픽 (일부)", "en": "Graphics (partial)" },
+      "status": "complete",
+      "teamSize": { "ko": "개인", "en": "Solo" },
+      "summary": {
+        "ko": "블렌더로 만든 개인 공간 렌더링 과제.",
+        "en": "A personal-space rendering piece made in Blender."
+      },
+      "tags": ["Blender", "Rendering", "Solo"],
+      "links": { "github": null, "youtube": null, "download": null },
+      "notion": "https://app.notion.com/p/2-1-2024-3D-COZY-ROOM-3D-179f51f0e93e80c599edfc9c7b352f54",
+      "note": {
+        "ko": "케이크, 종이컵, 사진 및 포스터 내용은 외부 에셋/자료 사용. 이외의 것은 직접 제작.",
+        "en": "The cake, paper cups, photos, and poster artwork use external assets. Everything else was made by hand."
+      },
+      "needsContent": true,
+      "sections": []
+    },
+
+    {
+      "id": "gamemoi",
+      "title": { "ko": "게임모이 (GameMoi)", "en": "GameMoi" },
+      "org": "myongji-etc",
+      "featured": false,
+      "order": 13,
+      "period": "2024",
+      "periodNote": { "ko": "2학년 1학기 웹사이트 기획 및 디자인", "en": "Year 2 Semester 1, web planning & design" },
+      "engine": { "ko": "Adobe XD", "en": "Adobe XD" },
+      "role": { "ko": "기획 · 그래픽 · 프로그래밍", "en": "Planning · Graphics · Programming" },
+      "task": { "ko": "웹사이트 기획 및 디자인 전반", "en": "Website planning and design, end to end" },
+      "assets": { "ko": "없음", "en": "None" },
+      "status": "complete",
+      "teamSize": { "ko": "개인", "en": "Solo" },
+      "summary": {
+        "ko": "게임 커뮤니티 웹사이트를 기획하고 XD로 디자인한 개인 과제.",
+        "en": "A solo assignment planning a game community website and designing it in Adobe XD."
+      },
+      "tags": ["Adobe XD", "UI/UX", "Web Design", "Solo"],
+      "links": { "github": null, "youtube": null, "download": null },
+      "notion": "https://app.notion.com/p/2-1-179f51f0e93e80889ac2d49a75453f6c",
+      "needsContent": true,
+      "sections": []
+    },
+
+    {
+      "id": "charactor-fight-draft",
+      "title": { "ko": "Charactor Fight", "en": "Charactor Fight" },
+      "org": "gamein",
+      "featured": false,
+      "order": 14,
+      "period": null,
+      "periodNote": null,
+      "engine": null,
+      "role": null,
+      "task": null,
+      "assets": null,
+      "status": "wip",
+      "teamSize": null,
+      "summary": {
+        "ko": "노션 원본이 아직 템플릿 상태입니다. 내용 정리 후 공개할 예정입니다.",
+        "en": "The source page is still an unfilled template. Will be published once written up."
+      },
+      "tags": [],
+      "links": { "github": null, "youtube": null, "download": null },
+      "notion": "https://app.notion.com/p/Charactor-Fight-322f51f0e93e81df8b71d218242d2baa",
+      "needsContent": true,
+      "hidden": true,
+      "sections": []
+    }
+  ]
+}
