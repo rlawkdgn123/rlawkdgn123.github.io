@@ -142,7 +142,50 @@
           "en": "Git / SVN"
         }
       ]
-    }
+    },
+    "photo": "assets/img/profile.jpg",
+    "history": [
+      {
+        "heading": {
+          "ko": "엔진을 만들게 된 이유",
+          "en": "Why I build engines"
+        },
+        "prose": {
+          "ko": "유니티로 게임을 만들다 보면 어느 순간 \"이건 왜 이렇게 동작하지\"에서 막힙니다. 인스펙터에 값을 넣으면 캐릭터가 움직이는데, 그 사이에 무엇이 있는지는 모르는 상태였습니다. 그게 답답해서 직접 만들어보기 시작했습니다. GDI로 AngryBirds를, WinAPI로 콜로세움의 렌더·인풋·타임 시스템을, 그다음엔 Direct2D로 컴포넌트 구조를 갖춘 엔진 두 개를 올렸습니다. 유니티의 UI 시스템과 컴포넌트 모델을 뜯어보고 필요한 부분만 골라 다시 구현하는 방식이었습니다. 만들어보고 나서야 상용 엔진이 왜 그렇게 설계되었는지, 어디서 문제가 생기는지가 보이기 시작했습니다.",
+          "en": "Building games in Unity, you eventually hit a wall that isn't \"how do I do this\" but \"why does this work the way it does.\" I could type a value into the Inspector and watch a character move, without knowing what sat in between. That gap bothered me enough to start building my own. AngryBirds on GDI. The render, input, and time systems for Colosseum on raw WinAPI. Then two Direct2D engines with proper component architectures. My method was to take apart Unity's UI system and component model, pick out what actually mattered, and reimplement it. Only after building one did I start to see why commercial engines are designed the way they are — and where they break."
+        }
+      },
+      {
+        "heading": {
+          "ko": "지나온 길",
+          "en": "The path here"
+        },
+        "prose": {
+          "ko": "인천정보산업고등학교 IT특성화 과정에서 시작해 명지전문대 소프트웨어콘텐츠과를 졸업했습니다. 그 사이 국군지휘통신사령부에서 M/W 운용병으로 복무하고 병장으로 만기전역했습니다. 지금은 게임인재원에 재학하며 한국방송통신대학교 컴퓨터과학과 3학년을 병행하고 있습니다.\n\n명지전문대 시절에는 캡스톤 프로젝트 두 개를 맡았습니다. 강마록에서는 진행 중이던 팀에 중간 합류해 뒤엉킨 폴더 구조를 다시 잡고 플레이어와 스킬 시스템을 담당했고, 이상한 베이커리에서는 언리얼을 처음 써보며 오브젝트 풀링 기반 이벤트 시스템을 만들었습니다. 3D그래픽 수업에서 블렌더로 만든 작업물도 함께 남아 있습니다.",
+          "en": "I started in the IT track at Incheon Information Industry High School and graduated from Myongji College's Software Contents program. In between I served in the ROK Armed Forces Command & Communication as a microwave systems operator, completing full service and discharging as a Sergeant. I'm now enrolled at the Game Talent Academy while working through my third year of Computer Science at Korea National Open University.\n\nAt Myongji I took on two capstone projects. On Gangmarok I joined a team already in motion, untangled its folder structure, and owned the player and skill systems. On The Strange Bakery I picked up Unreal for the first time and built an object-pooled event system. Alongside those, some Blender work from my 3D graphics coursework is still in the portfolio."
+        }
+      },
+      {
+        "heading": {
+          "ko": "협업에서 배운 것",
+          "en": "What collaboration taught me"
+        },
+        "prose": {
+          "ko": "펠리니아에서 처음 팀장을 맡았습니다. 8인 팀에서 Git/SVN 브랜치 전략을 운영하고 PR을 리뷰했는데, 엔진 설계는 매끄럽게 굴러갔지만 콘텐츠 제작에서 문서화가 부족해 전달 오류가 났습니다. 구조를 잘 짜는 것과 그 구조를 팀에 전달하는 것은 다른 일이라는 걸 그때 알았습니다.\n\n그 경험에서 작업을 세분화해 리스트업하고 팀원이 자율적으로 가져가는 \"퀘스트 게시판\" 방식을 제안하게 되었습니다. 대기 시간을 줄이면서 각자 속도를 유지할 수 있는 방법을 계속 찾고 있습니다. 글라디아토르에서는 반복 작업을 직접 손으로 처리하는 대신 에디터 스크립트와 MCP를 붙여 자동화했는데, 도구를 만들어 해결하는 습관이 팀 전체의 시간을 아낀다는 것도 체감했습니다.",
+          "en": "Felinia was my first time leading. I ran the Git/SVN branch strategy and reviewed PRs across an eight-person team. The engine design went smoothly, but thin documentation on the content side caused handoff errors. That was the lesson: designing a good structure and communicating that structure to a team are two different jobs.\n\nOut of that came a proposal I still believe in — a \"quest board\" workflow where work is broken into fine-grained tickets that teammates claim themselves, cutting idle time without dictating anyone's pace. On Gladiator I stopped hand-editing repetitive work and wired up editor scripts with MCP instead, which made it concrete that building a tool saves the whole team's time, not just mine."
+        }
+      },
+      {
+        "heading": {
+          "ko": "앞으로",
+          "en": "Where I'm going"
+        },
+        "prose": {
+          "ko": "자체 엔진을 만들어본 경험을 바탕으로 상용 엔진의 문제를 더 깊이 진단할 수 있는 클라이언트 프로그래머가 되고 싶습니다. 최근에는 Who Is VS?에서 네트워크 패킷을 다루며 서버와 맞물리는 UI 흐름을 만들었고, 그쪽 경험을 더 쌓아가고 있습니다. 장기적으로는 직접 만든 엔진을 실제로 쓸 수 있는 수준까지 끌어올리는 것이 목표입니다.",
+          "en": "I want to be a client programmer who can diagnose problems inside commercial engines because I've built one myself. Most recently, on Who Is VS?, I worked with network packets and built UI flows that interlock with a server — an area I'm still deepening. Longer term, my goal is to take an engine I wrote and push it to the point where it's genuinely usable."
+        }
+      }
+    ]
   },
   "orgs": {
     "gamein": {

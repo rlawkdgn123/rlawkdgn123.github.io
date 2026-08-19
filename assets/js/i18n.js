@@ -2,28 +2,25 @@
 window.I18N = {
   ko: {
     htmlLang: 'ko',
+    siteTitle: '김장후 · KimJangHu — Game Client Programmer',
     skipToContent: '본문으로 건너뛰기',
     brandText: '포트폴리오',
-    navAbout: '소개',
-    navSkills: '기술',
+    navProfile: '프로필',
     navProjects: '프로젝트',
 
-    siteTitle: '김장후 · KimJangHu — Game Client Programmer',
     heroEyebrow: '게임 클라이언트 프로그래머',
-    notionOriginal: '노션 원본',
+    aboutMe: 'About Me',
+    aboutMeLead: '어떤 길을 지나 여기까지 왔는지에 대한 이야기입니다.',
+    backToHome: '홈으로',
+    contactLabel: '연락처',
 
-    statProjects: '프로젝트',
-    statEngines: '자체 엔진 프로젝트',
-    statAwards: '수상',
-
-    aboutTitle: '소개',
+    profileTitle: '프로필',
     education: '학력',
     awards: '수상',
     certifications: '자격증',
     military: '병역',
     inProgress: '재학 중',
 
-    skillsTitle: '기술',
     skillLanguages: '프로그래밍 언어',
     skillEngines: '엔진',
     skillTools: '툴',
@@ -54,28 +51,25 @@ window.I18N = {
 
   en: {
     htmlLang: 'en',
+    siteTitle: 'KimJangHu — Game Client Programmer',
     skipToContent: 'Skip to content',
     brandText: 'Portfolio',
-    navAbout: 'About',
-    navSkills: 'Skills',
+    navProfile: 'Profile',
     navProjects: 'Projects',
 
-    siteTitle: 'KimJangHu — Game Client Programmer',
     heroEyebrow: 'Game Client Programmer',
-    notionOriginal: 'Notion source',
+    aboutMe: 'About Me',
+    aboutMeLead: 'The longer version — how I got here.',
+    backToHome: 'Back to home',
+    contactLabel: 'Contact',
 
-    statProjects: 'Projects',
-    statEngines: 'In-house engine projects',
-    statAwards: 'Awards',
-
-    aboutTitle: 'About',
+    profileTitle: 'Profile',
     education: 'Education',
     awards: 'Awards',
     certifications: 'Certifications',
     military: 'Military Service',
     inProgress: 'Enrolled',
 
-    skillsTitle: 'Skills',
     skillLanguages: 'Languages',
     skillEngines: 'Engines',
     skillTools: 'Tools',

@@ -12,7 +12,7 @@ data/projects.json      프로필 + 프로젝트 전체 데이터 (한국어/영
 assets/css/style.css    스타일 (다크 기본, 라이트 자동 대응)
 assets/js/i18n.js       UI 라벨 사전
 assets/js/main.js       렌더링 · 언어 토글 · 필터 · 라우팅
-assets/img/             프로젝트 스크린샷 (노션에서 가져온 14장)
+assets/img/             프로필 사진 + 프로젝트 스크린샷 (노션에서 가져온 14장)
 ```
 
 ## 내용 수정하기
@@ -23,6 +23,14 @@ assets/img/             프로젝트 스크린샷 (노션에서 가져온 14장)
 - **새 프로젝트 추가** — `projects` 배열에 객체를 하나 추가합니다. `id` 는 URL(`#/project/<id>`)이 되므로 영문 소문자와 하이픈만 사용하세요.
 - **목록에서 감추기** — `"hidden": true` 를 넣습니다.
 - **이미지 추가** — 파일을 `assets/img/` 에 넣고 `"images": ["assets/img/파일명.jpg"]` 배열에 경로를 씁니다. 첫 번째 이미지가 카드 썸네일로도 쓰입니다.
+
+### About Me 글 수정
+
+`profile.history` 배열이 About Me 페이지(`#/about-me`)의 본문입니다. 항목마다 `heading` 과 `prose` 가 있고, `prose` 안에서 빈 줄(`
+
+`)을 넣으면 문단이 나뉩니다.
+
+`profile.photo` 를 지우면 사진 대신 이니셜(KJH) 블록이 표시됩니다.
 - **상단 고정** — `"featured": true`, 순서는 `order` 숫자로 조정합니다.
 
 번역 가능한 값은 모두 `{ "ko": "...", "en": "..." }` 형태입니다. `en` 이 없으면 한국어로 자동 대체됩니다.

@@ -17,6 +17,19 @@
 
 <a class="skip-link" href="#main" data-i18n="skipToContent">본문으로 건너뛰기</a>
 
+<!-- Inline icon sprite; referenced with <use> so the markup stays light. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-github" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.45-1.19-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.560 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.4 9.4 0 0 1 5.01 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.35 4.81-4.58 5.06.36.32.68.94.68 1.9v2.82c0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/>
+  </symbol>
+  <symbol id="i-notion" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M4.3 3.7 14.9 2.9c1.3-.1 1.6.1 2.4.7l3.4 2.4c.6.4.8.5.8 1v13.2c0 .9-.3 1.4-1.4 1.5l-12.3.8c-.9.1-1.3-.1-1.8-.7l-2.5-3.2c-.5-.7-.7-1.2-.7-1.8V5.2c0-.7.3-1.3 1.5-1.5Zm11 1.7L4.9 6.1c-.5 0-.6.3-.4.5l1.6 1.2c.3.2.7.4 1.3.4l11-.7c.2 0 .1-.3-.1-.4l-2-1.4c-.3-.2-.7-.4-1.4-.3ZM8 19.3l10.2-.6c.3 0 .4-.2.4-.5V8.6c0-.3-.1-.4-.4-.4L8 8.8c-.3 0-.4.2-.4.5v9.6c0 .3.1.4.4.4Zm2 -8.9 6.2-.4c.2 0 .3.1.3.3v.5c0 .2-.1.3-.3.3l-1.5.1v6.1c0 .2-.1.3-.3.3l-1 .1c-.2 0-.3-.1-.4-.3l-2.4-5.4v5.1l1.4-.1c.2 0 .3.1.3.3v.5c0 .2-.1.3-.3.3l-2.6.2c-.2 0-.3-.1-.3-.3v-.5c0-.2.1-.3.3-.3l.7-.1v-6.1l-.6.1c-.2 0-.3-.1-.3-.3v-.5c0-.2.1-.3.3-.3Z"/>
+  </symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5h18v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11Zm0 .5 9 6.5 9-6.5"/>
+  </symbol>
+</svg>
+
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="#/">
@@ -24,8 +37,7 @@
       <span class="brand-text" data-i18n="brandText">포트폴리오</span>
     </a>
     <nav class="site-nav" aria-label="Primary">
-      <a href="#about" data-i18n="navAbout">소개</a>
-      <a href="#skills" data-i18n="navSkills">기술</a>
+      <a href="#profile" data-i18n="navProfile">프로필</a>
       <a href="#projects" data-i18n="navProjects">프로젝트</a>
     </nav>
     <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch language">
@@ -41,60 +53,72 @@
   <div id="view-home">
 
     <section class="hero">
-      <div class="wrap">
-        <p class="hero-eyebrow" data-i18n="heroEyebrow">게임 클라이언트 프로그래머</p>
-        <h1 class="hero-name" id="hero-name"></h1>
-        <p class="hero-sub" id="hero-sub"></p>
-        <p class="hero-tagline" id="hero-tagline"></p>
-        <p class="hero-intro" id="hero-intro"></p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" id="hero-email" href="#"></a>
-          <a class="btn" id="hero-github" href="#" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn btn-ghost" id="hero-notion" href="#" target="_blank" rel="noopener" data-i18n="notionOriginal">노션 원본</a>
+      <div class="wrap hero-grid">
+
+        <div class="hero-photo">
+          <img id="profile-photo" alt="" width="413" height="413">
         </div>
-        <dl class="hero-stats" id="hero-stats"></dl>
+
+        <div class="hero-text">
+          <p class="hero-eyebrow" data-i18n="heroEyebrow">게임 클라이언트 프로그래머</p>
+          <h1 class="hero-name" id="hero-name"></h1>
+          <p class="hero-sub" id="hero-sub"></p>
+          <p class="hero-tagline" id="hero-tagline"></p>
+          <p class="hero-intro" id="hero-intro"></p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#/about-me" data-i18n="aboutMe">About Me</a>
+            <span class="icon-links">
+              <a class="icon-btn" id="hero-github" href="#" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
+                <svg width="19" height="19" aria-hidden="true"><use href="#i-github"/></svg>
+              </a>
+              <a class="icon-btn" id="hero-notion" href="#" target="_blank" rel="noopener" title="Notion" aria-label="Notion">
+                <svg width="19" height="19" aria-hidden="true"><use href="#i-notion"/></svg>
+              </a>
+            </span>
+          </div>
+
+          <p class="hero-contact">
+            <svg class="contact-icon" width="16" height="16" aria-hidden="true"><use href="#i-mail"/></svg>
+            <span id="hero-email"></span>
+          </p>
+        </div>
+
       </div>
     </section>
 
-    <section class="section" id="about">
+    <!-- Profile facts: education, awards, service, certs and skills in one dense block. -->
+    <section class="section" id="profile">
       <div class="wrap">
-        <h2 class="section-title" data-i18n="aboutTitle">소개</h2>
-        <div class="about-grid">
-          <div class="card">
-            <h3 class="card-title" data-i18n="education">학력</h3>
-            <ul class="timeline" id="about-education"></ul>
+        <h2 class="section-title" data-i18n="profileTitle">프로필</h2>
+        <div class="facts">
+          <div class="fact">
+            <h3 class="fact-label" data-i18n="education">학력</h3>
+            <ul class="fact-list" id="f-education"></ul>
           </div>
-          <div class="card">
-            <h3 class="card-title" data-i18n="awards">수상</h3>
-            <ul class="plain-list" id="about-awards"></ul>
+          <div class="fact">
+            <h3 class="fact-label" data-i18n="awards">수상</h3>
+            <ul class="fact-list" id="f-awards"></ul>
           </div>
-          <div class="card">
-            <h3 class="card-title" data-i18n="certifications">자격증</h3>
-            <ul class="cert-list" id="about-certs"></ul>
+          <div class="fact">
+            <h3 class="fact-label" data-i18n="certifications">자격증</h3>
+            <ul class="fact-list" id="f-certs"></ul>
           </div>
-          <div class="card">
-            <h3 class="card-title" data-i18n="military">병역</h3>
-            <p class="card-body" id="about-military"></p>
+          <div class="fact">
+            <h3 class="fact-label" data-i18n="military">병역</h3>
+            <ul class="fact-list" id="f-military"></ul>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="skills">
-      <div class="wrap">
-        <h2 class="section-title" data-i18n="skillsTitle">기술</h2>
-        <div class="skills-grid">
-          <div class="skill-group">
-            <h3 class="skill-label" data-i18n="skillLanguages">프로그래밍 언어</h3>
-            <ul class="chips" id="skills-languages"></ul>
+          <div class="fact fact-wide">
+            <h3 class="fact-label" data-i18n="skillLanguages">프로그래밍 언어</h3>
+            <ul class="chips chips-sm" id="f-languages"></ul>
           </div>
-          <div class="skill-group">
-            <h3 class="skill-label" data-i18n="skillEngines">엔진</h3>
-            <ul class="chips" id="skills-engines"></ul>
+          <div class="fact fact-wide">
+            <h3 class="fact-label" data-i18n="skillEngines">엔진</h3>
+            <ul class="chips chips-sm" id="f-engines"></ul>
           </div>
-          <div class="skill-group">
-            <h3 class="skill-label" data-i18n="skillTools">툴</h3>
-            <ul class="chips" id="skills-tools"></ul>
+          <div class="fact fact-wide">
+            <h3 class="fact-label" data-i18n="skillTools">툴</h3>
+            <ul class="chips chips-sm" id="f-tools"></ul>
           </div>
         </div>
       </div>
@@ -110,7 +134,7 @@
 
   </div>
 
-  <!-- ============ PROJECT DETAIL ============ -->
+  <!-- ============ PROJECT DETAIL / ABOUT ME ============ -->
   <div id="view-detail" hidden></div>
 
 </main>
@@ -119,9 +143,13 @@
   <div class="wrap footer-inner">
     <p id="footer-name"></p>
     <p class="footer-links">
-      <a id="footer-email" href="#"></a>
-      <a id="footer-github" href="#" target="_blank" rel="noopener">GitHub</a>
-      <a id="footer-notion" href="#" target="_blank" rel="noopener" data-i18n="notionOriginal">노션 원본</a>
+      <span id="footer-email"></span>
+      <a class="icon-btn icon-btn-sm" id="footer-github" href="#" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
+        <svg width="17" height="17" aria-hidden="true"><use href="#i-github"/></svg>
+      </a>
+      <a class="icon-btn icon-btn-sm" id="footer-notion" href="#" target="_blank" rel="noopener" title="Notion" aria-label="Notion">
+        <svg width="17" height="17" aria-hidden="true"><use href="#i-notion"/></svg>
+      </a>
     </p>
   </div>
 </footer>

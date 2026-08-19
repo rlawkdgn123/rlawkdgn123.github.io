@@ -64,7 +64,12 @@
     }
   }
 
-  /* ---------- hero + about + skills ---------- */
+  /* ---------- hero + profile facts ---------- */
+
+  function emailAddress() {
+    var e = state.data.profile.email;
+    return e.user + '@' + e.domain;
+  }
 
   function renderProfile() {
     var p = state.data.profile;
@@ -74,15 +79,23 @@
     document.getElementById('hero-tagline').textContent = L(p.tagline);
     document.getElementById('hero-intro').textContent = L(p.intro);
 
-    // Email is assembled at runtime so it never sits in the HTML as plain text.
-    var address = p.email.user + '@' + p.email.domain;
-    var heroEmail = document.getElementById('hero-email');
-    heroEmail.href = 'mailto:' + address;
-    heroEmail.textContent = address;
+    var photo = document.getElementById('profile-photo');
+    if (p.photo) {
+      photo.src = p.photo;
+      photo.alt = L(p.name);
+    } else {
+      // No photo on disk yet — fall back to an initials monogram.
+      photo.remove();
+      var box = document.querySelector('.hero-photo');
+      if (box && !box.querySelector('.photo-fallback')) {
+        box.appendChild(el('div', 'photo-fallback', 'KJH'));
+      }
+    }
 
-    var footerEmail = document.getElementById('footer-email');
-    footerEmail.href = 'mailto:' + address;
-    footerEmail.textContent = address;
+    // Email is assembled at runtime so it never sits in the HTML as plain text.
+    var address = emailAddress();
+    document.getElementById('hero-email').textContent = address;
+    document.getElementById('footer-email').textContent = address;
 
     document.getElementById('hero-github').href = p.github;
     document.getElementById('hero-notion').href = p.notion;
@@ -91,57 +104,41 @@
     document.getElementById('footer-name').textContent =
       L(p.name) + ' · ' + new Date().getFullYear();
 
-    // Stats — counted from real data, never hard-coded.
-    var projects = visibleProjects();
-    var engineCount = projects.filter(function (item) { return item.inHouseEngine; }).length;
-
-    var stats = [
-      { n: projects.length, label: t('statProjects') },
-      { n: engineCount, label: t('statEngines') },
-      { n: p.awards.length, label: t('statAwards') }
-    ];
-    var statsBox = document.getElementById('hero-stats');
-    clear(statsBox);
-    stats.forEach(function (s) {
-      var group = el('div', 'stat');
-      group.appendChild(el('dt', 'stat-label', s.label));
-      group.appendChild(el('dd', 'stat-value', String(s.n)));
-      statsBox.appendChild(group);
-    });
-
-    // Education
-    var eduBox = document.getElementById('about-education');
+    // Education — newest first, current studies marked.
+    var eduBox = document.getElementById('f-education');
     clear(eduBox);
     p.education.forEach(function (item) {
-      var li = el('li', 'timeline-item' + (item.current ? ' is-current' : ''));
-      li.appendChild(el('span', 'timeline-text', L(item)));
-      if (item.current) li.appendChild(el('span', 'badge badge-current', t('inProgress')));
+      var li = el('li', 'fact-item' + (item.current ? ' is-current' : ''));
+      li.appendChild(el('span', null, L(item)));
       eduBox.appendChild(li);
     });
 
     // Awards
-    var awardBox = document.getElementById('about-awards');
+    var awardBox = document.getElementById('f-awards');
     clear(awardBox);
     p.awards.forEach(function (item) {
-      awardBox.appendChild(el('li', null, L(item)));
+      awardBox.appendChild(el('li', 'fact-item', L(item)));
     });
 
-    // Certifications
-    var certBox = document.getElementById('about-certs');
+    // Certifications — name plus grade on one line.
+    var certBox = document.getElementById('f-certs');
     clear(certBox);
     p.certifications.forEach(function (item) {
-      var li = el('li', 'cert-item');
-      li.appendChild(el('span', 'cert-name', L(item.name)));
-      li.appendChild(el('span', 'cert-grade', L(item.grade)));
+      var li = el('li', 'fact-item fact-row');
+      li.appendChild(el('span', null, L(item.name)));
+      li.appendChild(el('span', 'fact-grade', L(item.grade)));
       certBox.appendChild(li);
     });
 
-    document.getElementById('about-military').textContent = L(p.military);
+    // Military service
+    var milBox = document.getElementById('f-military');
+    clear(milBox);
+    milBox.appendChild(el('li', 'fact-item', L(p.military)));
 
     // Skills
-    fillChips('skills-languages', p.skills.languages);
-    fillChips('skills-engines', p.skills.engines);
-    fillChips('skills-tools', p.skills.tools);
+    fillChips('f-languages', p.skills.languages);
+    fillChips('f-engines', p.skills.engines);
+    fillChips('f-tools', p.skills.tools);
   }
 
   function fillChips(id, list) {
@@ -150,6 +147,65 @@
     list.forEach(function (item) {
       box.appendChild(el('li', 'chip', L(item)));
     });
+  }
+
+  /* ---------- about me ---------- */
+
+  function renderAboutMe() {
+    var p = state.data.profile;
+    var view = document.getElementById('view-detail');
+    clear(view);
+
+    var wrap = el('div', 'wrap wrap-narrow');
+
+    var back = el('a', 'back-link', '← ' + t('backToHome'));
+    back.href = '#/';
+    wrap.appendChild(back);
+
+    var head = el('header', 'detail-head about-head');
+    if (p.photo) {
+      var portrait = el('div', 'about-portrait');
+      var img = el('img');
+      img.src = p.photo;
+      img.alt = L(p.name);
+      portrait.appendChild(img);
+      head.appendChild(portrait);
+    }
+    var headText = el('div');
+    headText.appendChild(el('h1', 'detail-title', t('aboutMe')));
+    headText.appendChild(el('p', 'detail-summary', t('aboutMeLead')));
+    head.appendChild(headText);
+    wrap.appendChild(head);
+
+    var content = el('div', 'detail-content about-content');
+    (p.history || []).forEach(function (section) {
+      var sec = el('section', 'detail-section');
+      sec.appendChild(el('h2', 'detail-heading', L(section.heading)));
+      // Blank lines in the source become separate paragraphs.
+      L(section.prose).split('\n\n').forEach(function (para) {
+        if (para.trim()) sec.appendChild(el('p', 'detail-prose', para.trim()));
+      });
+      content.appendChild(sec);
+    });
+
+    var contact = el('div', 'about-contact');
+    contact.appendChild(el('span', 'about-contact-label', t('contactLabel')));
+    var links = el('div', 'detail-links');
+    [
+      { href: 'mailto:' + emailAddress(), label: emailAddress(), external: false },
+      { href: p.github, label: t('linkGithub'), external: true },
+      { href: p.notion, label: t('linkNotion'), external: true }
+    ].forEach(function (l) {
+      var a = el('a', 'btn btn-sm', l.label);
+      a.href = l.href;
+      if (l.external) { a.target = '_blank'; a.rel = 'noopener'; }
+      links.appendChild(a);
+    });
+    contact.appendChild(links);
+    content.appendChild(contact);
+
+    wrap.appendChild(content);
+    view.appendChild(wrap);
   }
 
   /* ---------- project list ---------- */
@@ -377,6 +433,7 @@
 
   function currentRoute() {
     var hash = location.hash || '#/';
+    if (/^#\/about-me/.test(hash)) return { name: 'about' };
     var match = hash.match(/^#\/project\/([\w-]+)/);
     return match ? { name: 'detail', id: match[1] } : { name: 'home' };
   }
@@ -392,6 +449,15 @@
     var r = currentRoute();
     var home = document.getElementById('view-home');
     var detail = document.getElementById('view-detail');
+
+    if (r.name === 'about') {
+      renderAboutMe();
+      home.hidden = true;
+      detail.hidden = false;
+      document.title = t('aboutMe') + ' — ' + L(state.data.profile.name);
+      if (!preserveScroll) window.scrollTo(0, 0);
+      return;
+    }
 
     if (r.name === 'detail') {
       var project = findProject(r.id);
