@@ -12,6 +12,7 @@ data/projects.json      프로필 + 프로젝트 전체 데이터 (한국어/영
 assets/css/style.css    스타일 (다크 기본, 라이트 자동 대응)
 assets/js/i18n.js       UI 라벨 사전
 assets/js/main.js       렌더링 · 언어 토글 · 필터 · 라우팅
+serve.py                로컬 미리보기 서버 (캐시 없음)
 assets/img/             프로필 사진 + 프로젝트 스크린샷 (노션에서 가져온 14장)
 ```
 
@@ -56,10 +57,12 @@ assets/img/             프로필 사진 + 프로젝트 스크린샷 (노션에�
 ## 로컬에서 확인
 
 ```bash
-python -m http.server 8000
+python serve.py
 ```
 
-<http://localhost:8000> 으로 접속합니다. `file://` 로 직접 열면 `fetch` 가 막혀 데이터가 로드되지 않습니다.
+<http://localhost:8000> 으로 접속합니다. `serve.py` 는 캐시를 끄기 때문에 새로고침하면 항상 최신 파일이 보입니다. (`python -m http.server` 를 쓰면 브라우저가 예전 CSS/JS를 계속 붙들고 있어 수정이 반영되지 않은 것처럼 보입니다.)
+
+`file://` 로 직접 열면 `fetch` 가 막혀 데이터가 로드되지 않습니다.
 
 ## 원본
 
@@ -70,3 +73,15 @@ python -m http.server 8000
 노션에 있던 이미지 14장을 받아 `assets/img/` 에 넣어두었습니다. 웹용으로 리사이즈(최대 가로 1600px)했고, 사진성 이미지는 JPEG, UI·다이어그램처럼 글자가 있는 이미지는 PNG로 저장했습니다. 전체 1.5MB.
 
 새 이미지를 넣을 때도 같은 기준을 권합니다 — 가로 1600px 이하, 스크린샷은 PNG, 렌더샷·사진은 JPEG.
+
+## CSS / JS 를 수정했을 때
+
+`index.html` 의 에셋 링크에 `?v=2` 같은 버전 번호가 붙어 있습니다.
+
+```html
+<link rel="stylesheet" href="assets/css/style.css?v=2">
+<script src="assets/js/i18n.js?v=2"></script>
+<script src="assets/js/main.js?v=2"></script>
+```
+
+`style.css` / `i18n.js` / `main.js` 를 고쳐서 배포할 때는 이 숫자를 **함께 올려주세요**. 그러지 않으면 이미 사이트를 본 적 있는 사람의 브라우저가 예전 파일을 그대로 쓰기 때문에, 레이아웃이 깨져 보일 수 있습니다. (`data/projects.json` 은 `fetch` 로 받아오므로 해당 없음.)
